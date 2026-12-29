@@ -10,9 +10,10 @@ class Category(models.Model):
 class Recipe(models.Model):
     title = models.CharField(max_length=100)
     description = models.TextField()    # texto largo
-    instructions = models.TextField()   # texto largo
+    instructions = models.TextField()   
     prep_time = models.PositiveIntegerField()     # número (minutos)
-    servings = models.PositiveIntegerField()       # número (raciones)
+    servings = models.PositiveIntegerField()       
+    cost = models.DecimalField(max_digits=5, decimal_places=2)
     pub_date = models.DateTimeField(auto_now_add=True)       # fecha automática
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
     author = models.ForeignKey(User, on_delete=models.CASCADE)         # unión con User
