@@ -2,13 +2,11 @@
 
 {% block main %}
 <h1>Recipes</h1>
+<div class="recipe-grid">
 {% for recipe in recipes %}
-    <article>
-        <h2><a href="{% url 'recipe_detail' recipe.id %}">{{ recipe.title }}</a></h2>
-        <p>{{ recipe.description }}</p>
-        <p>{{ recipe.prep_time }} min · {{ recipe.cost }} €</p>
-    </article>
+    {% include 'recipes/recipe_card.html' %}
 {% empty %}
     <p>No recipes yet.</p>
 {% endfor %}
+</div>
 {% endblock %}
