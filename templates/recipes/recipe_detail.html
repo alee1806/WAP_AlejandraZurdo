@@ -7,7 +7,7 @@
     <div>
         <h1>{{ recipe.title }}</h1>
         <p>{{ recipe.description }}</p>
-        <p>{{ recipe.cost }} € · {{ recipe.prep_time }} min · {{ recipe.servings }} servings</p>
+        <p>{{ recipe.cost }} € · {{ recipe.prep_time }} min · {{ recipe.servings }} servings</p> por serving{{ recipe.servings|pluralize }}</p>
         <p>Level: {{ recipe.category }}</p>
     </div>
     <div class="card">
