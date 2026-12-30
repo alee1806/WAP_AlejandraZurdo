@@ -1,0 +1,36 @@
+:root {
+    --rose: #a06c66;
+    --paper: #fdf8f7;
+    --ink: #3a1a20;
+    --garnet: #8c2f3f;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--paper);
+    color: rgb(15, 15, 15);          
+}
+
+header {
+    background: rgb(153, 95, 106);     
+    padding: 1.5rem;
+}
+
+header a {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+article h2 {
+    color: rgb(119, 33, 33);          /* el granate de los títulos */
+    text-transform: uppercase;
+}
