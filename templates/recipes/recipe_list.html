@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block main %}
+<h1>Recipes</h1>
+{% for recipe in recipes %}
+    <article>
+        <h2>{{ recipe.title }}</h2>
+        <p>{{ recipe.description }}</p>
+        <p>{{ recipe.prep_time }} min · {{ recipe.cost }} €</p>
+    </article>
+{% empty %}
+    <p>No recipes yet.</p>
+{% endfor %}
+{% endblock %}
