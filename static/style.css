@@ -1,5 +1,5 @@
 :root {
-    --rose: #a06c66;
+    --rose: #995f6a;
     --paper: #fdf8f7;
     --ink: #3a1a20;
     --garnet: #8c2f3f;
@@ -9,16 +9,16 @@ body {
     margin: 0;
     font-family: system-ui, sans-serif;
     background: var(--paper);
-    color: rgb(15, 15, 15);          
+    color: var(--ink);          
 }
 
 header {
-    background: rgb(153, 95, 106);     
+    background: var(--rose);     
     padding: 1.5rem;
 }
 
 header a {
-    color: white;
+    color: var(--paper);
     font-size: 1.5rem;
     font-weight: bold;
     text-decoration: none;
@@ -31,6 +31,31 @@ main {
 }
 
 article h2 {
-    color: rgb(119, 33, 33);          /* el granate de los títulos */
+    color: var(--garnet);          
     text-transform: uppercase;
+}
+
+article h2 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.recipe h1 {
+    color: var(--garnet);
+    font-size: 3rem;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.card {
+    background: #e3c9a4;
+    padding: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+    .recipe {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
 }

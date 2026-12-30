@@ -4,7 +4,7 @@
 <h1>Recipes</h1>
 {% for recipe in recipes %}
     <article>
-        <h2>{{ recipe.title }}</h2>
+        <h2><a href="{% url 'recipe_detail' recipe.id %}">{{ recipe.title }}</a></h2>
         <p>{{ recipe.description }}</p>
         <p>{{ recipe.prep_time }} min · {{ recipe.cost }} €</p>
     </article>
